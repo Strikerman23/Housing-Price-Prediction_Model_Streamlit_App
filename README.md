@@ -1,1 +1,2 @@
 # Housing-Price-Prediction_Model_Streamlit_App
+This repository documents the design, execution and results of a project that predicts the asking price of residential properties in India, in lakhs of rupees, from the attributes found in an online property listing. The data comprises 29,451 listings with twelve columns: who posted the listing, whether the property is under construction, RERA approval, the number of BHK, the property type, area in square feet, ready-to-move and resale flags, the address, geographic coordinates and the price.
